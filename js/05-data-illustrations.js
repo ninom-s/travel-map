@@ -142,6 +142,8 @@ const ILLS = [
     { k: "KCP", ic: "wokpan", name: "目の前で炒めるパスタ", trip: "af", cap: "スタッフの人が、赤いチェックの布をかけたコンロで、目の前でパスタを炒めてくれた", lv: 3, photos: [PH.am_chef] },
     { k: "AMB", ic: "gate", name: "アンボセリ国立公園のゲート", trip: "af", cap: "アンボセリ国立公園のゲートに到着。「KIMANA GATE」の看板が出ていた", lv: 3, photos: [PH.am_gate] },
     { k: "AMB", ic: "lakeroad", name: "湖の真ん中の一本道", trip: "af", cap: "ジープの屋根越しに見た、左右が水の一本道", lv: 3, photos: [PH.am_lake] },
+    { k: "NRT", ic: "ticket", name: "成田発バンコク行きの搭乗券", trip: "th", cap: "2026/11/21。朝9:15発を予約していたが、20日の夜に11:45発へ変更の連絡。その日のうちに寝台列車に乗る必要があり、少しでも早く着くよう、急遽11:15発に予約を変更した。Mとは席がバラバラになった", lv: 3, photos: [PH.th_ticket] },
+    { k: "DMK", ic: "wingsky", name: "成田からバンコクへ、機内の窓から", trip: "th", cap: "約7時間のフライト。パンや水が出ると思って何も持たずに乗ったが、機内の食べ物や飲み物は予約した人だけだったらしく、水すら出なかった", lv: 3, photos: [PH.th_gate, PH.th_wing, PH.th_land] },
     { k: "PSL", ic: "sleeper", name: "寝台列車で北へ（予定）", trip: "th", cap: "着いた日の夜、バンコクから一晩かけてチェンマイへ。2等のベッド。帰りも夜行列車" },
     { k: "CNX", ic: "lotus", name: "タイ式の足マッサージ（予定）", trip: "th", cap: "チェンマイに着いた日の予定" },
     { k: "DIN", ic: "elephant", name: "ドイ・インタノンと象の保護区ツアー（予定）", trip: "th", cap: "チェンマイからツアーで日帰りの予定" },
