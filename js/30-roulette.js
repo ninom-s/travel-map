@@ -534,7 +534,7 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
             el("rlkind").textContent = d[5] === "定" ? "定番" : "マニアック";
             el("rlcty").textContent = d[1];
             el("rlcity").textContent = d[2];
-            const tg = el("rltag"), tx = d[0] === "JPN" ? "日本" : d[0] === "THA" ? "予定の国" : EX.has(d[0]) ? "行ったことのある国" : "";
+            const tg = el("rltag"), tx = d[0] === "JPN" ? "日本" : d[0] === "THA" ? "行ったことのある国" : EX.has(d[0]) ? "行ったことのある国" : "";
             tg.textContent = tx;
             tg.hidden = !tx;
             el("rlwarn").hidden = !WARN.has(d[0]);
@@ -595,7 +595,7 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
                 el("rlkind").textContent = d[5] === "定" ? "定番" : "マニアック";
                 el("rlcty").textContent = d[1];
                 el("rlcity").textContent = d[2];
-                const tg = el("rltag"), tx = d[0] === "JPN" ? "日本" : d[0] === "THA" ? "予定の国" : EX.has(d[0]) ? "行ったことのある国" : "";
+                const tg = el("rltag"), tx = d[0] === "JPN" ? "日本" : d[0] === "THA" ? "行ったことのある国" : EX.has(d[0]) ? "行ったことのある国" : "";
                 tg.textContent = tx;
                 tg.hidden = !tx;
                 el("rlwarn").hidden = !WARN.has(d[0]);
