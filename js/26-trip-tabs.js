@@ -11,8 +11,8 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
     const tp = document.getElementById("tplay"), PLAYK = { sg: "eu", fu: "af" }, NAME = { sg: "ヨーロッパ一周", fu: "エジプト・ケニア", mina: "ハワイ・韓国・ロンドン" };
     // tabs＝旅のタブのボタン
     const tabs = [...document.querySelectorAll(".ttab")];
-    // sel＝いま選んでいるタブの集合（最初はヨーロッパ一周とエジプト・ケニア。index.html のタブの aria-pressed と js/08 の SHOW も同じにしておく）
-    let sel = new Set(["sg", "fu"]);
+    // sel＝いま選んでいるタブの集合（最初はヨーロッパ一周・エジプト・ケニア・タイ。index.html のタブの aria-pressed と js/08 の SHOW も同じにしておく）
+    let sel = new Set(["sg", "fu", "th"]);
     // only＝選んでいるのが1つならそのタブ、複数なら null
     const only = () => sel.size === 1 ? [...sel][0] : null;
     // syncTP＝選択に応じて再生ボタンの表示を切り替える
@@ -24,15 +24,22 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
     };
     syncTP();
     // 選んだ旅の寄港地の重心（複数のときの地球儀の向き）
-    // centroid＝選んだ旅の寄港地の重心
+    // centroid＝選んだ旅の寄港地が全部収まる範囲の真ん中（地球儀をその向きにする）。
+    // 点の平均だと、寄港地の多いヨーロッパに引っぱられて、遠いタイが縁に寄ってしまうので、範囲の中心を使う
     const centroid = () => {
         const pts = [];
         TRIPS.filter(t => tripOn(t.key)).forEach(t => t.stops.forEach(s => {
             if (P[s.k])
                 pts.push(P[s.k]);
         }));
-        const c = pts.length ? d3.geoCentroid({ type: "MultiPoint", coordinates: pts }) : [20, 30];
-        return c && isFinite(c[0]) ? c : [20, 30];
+        if (!pts.length)
+            return [20, 30];
+        const [[w, s], [e, n]] = d3.geoBounds({ type: "MultiPoint", coordinates: pts });
+        let lon = w <= e ? (w + e) / 2 : (w + e + 360) / 2;
+        if (lon > 180)
+            lon -= 360;
+        const c = [lon, (s + n) / 2];
+        return isFinite(c[0]) && isFinite(c[1]) ? c : [20, 30];
     };
     // 起動時の地球儀の向き（js/36-startup.js が使う）
     window.__selCentroid = centroid;
