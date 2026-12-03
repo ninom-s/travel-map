@@ -117,8 +117,8 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
             tt.hidden = true;
             tt.textContent = "";
         }
-        el("statsub").textContent = ts.length > 1 ? "いま地図に出している旅の合計" : (ts[0].key === "th" ? "タイ（予定の旅。計画の線から計算）" : TRIPNAME[ts[0].key]);
-        el("snote").textContent = "" + (hasPlan && !plan ? "タイは予定の旅で、計画の線から計算している。" : "");
+        el("statsub").textContent = ts.length > 1 ? "いま地図に出している旅の合計" : (ts[0].key === "th" ? "タイ（2026.11。計画の線から計算）" : TRIPNAME[ts[0].key]);
+        el("snote").textContent = "" + (hasPlan && !plan ? "タイの距離などは、計画の線から計算している。" : "");
     };
     // 外から呼べるように公開（旅の切り替え時に更新）
     window.__statsRefresh = refresh;

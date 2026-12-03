@@ -25,7 +25,7 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
         { id: "ke", tr: ["af"], name: "ケニア", lang: "スワヒリ語", tz: "Africa/Nairobi", v: "", g: { hello: ["Jambo", "ジャンボ"], thanks: ["Asante", "アサンテ"], extra: [["元気？", "Habari?", "ハバリ"], ["ようこそ", "Karibu", "カリブ"]] } },
         { id: "us", tr: ["hi"], name: "ハワイ", lang: "ハワイ語・英語", tz: "Pacific/Honolulu", v: "", g: { hello: ["Aloha", "アロハ"], am: ["Aloha kakahiaka", "アロハ カカヒアカ"], day: ["Aloha ʻauinalā", "アロハ アウイナラー"], pm: ["Aloha ahiahi", "アロハ アヒアヒ"], thanks: ["Mahalo", "マハロ"] } },
         { id: "kr", tr: ["ko"], name: "韓国", lang: "韓国語", tz: "Asia/Seoul", v: "ko-KR", g: { hello: ["안녕하세요", "アンニョンハセヨ"], thanks: ["감사합니다", "カムサハムニダ"] } },
-        { id: "th", tr: ["th"], name: "タイ（予定）", lang: "タイ語", tz: "Asia/Bangkok", v: "th-TH", g: { hello: ["สวัสดี", "サワッディー"], thanks: ["ขอบคุณ", "コップクン"] } },
+        { id: "th", tr: ["th"], name: "タイ（2026.11）", lang: "タイ語", tz: "Asia/Bangkok", v: "th-TH", g: { hello: ["สวัสดี", "サワッディー"], thanks: ["ขอบคุณ", "コップクン"] } },
         { id: "cn", tr: ["cn"], name: "中国", lang: "中国語", tz: "Asia/Shanghai", v: "zh-CN", g: { hello: ["你好", "ニーハオ"], am: ["早上好", "ザオシャンハオ"], day: ["下午好", "シアウーハオ"], pm: ["晚上好", "ワンシャンハオ"], thanks: ["谢谢", "シエシエ"] } }
     ];
     // 旅した時期の日付（夏時間の有無を、その時期の時刻で計算するため）。Mのロンドンは時期が分からないので冬の日

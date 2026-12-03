@@ -41,7 +41,7 @@ function drawOverlay() {
     gOver.selectAll("*").remove();
     items = [];
     // region labels (only when zoomed out)
-    [["RVN", "ヨーロッパ一周 2025.1–2", "eu", 12, 4], ["NBO", "エジプト・ケニア 2025.12–2026.1", "af", 16, 26], ["HNL", "ハワイ（Mとお母さん）", "hi", 12, -12], ["SEL", "韓国（M）", "ko", -104, -10], ["ECT", "ロンドン（M）", "ld", -118, 18], ["BKK", "タイ（予定）", "th", 12, 10], ["TSN", "中国（小5）", "cn", 12, -12], ["NRT", "日本", "", 10, -10]].forEach(([k, t, c, dx, dy]) => {
+    [["RVN", "ヨーロッパ一周 2025.1–2", "eu", 12, 4], ["NBO", "エジプト・ケニア 2025.12–2026.1", "af", 16, 26], ["HNL", "ハワイ（Mとお母さん）", "hi", 12, -12], ["SEL", "韓国（M）", "ko", -104, -10], ["ECT", "ロンドン（M）", "ld", -118, 18], ["BKK", "タイ 2026.11", "th", 12, 10], ["TSN", "中国（小5）", "cn", 12, -12], ["NRT", "日本", "", 10, -10]].forEach(([k, t, c, dx, dy]) => {
         const el = gOver.append("text").attr("class", `lbl big ${c} l1`).attr("data-pr", 0).attr("data-must", 1).attr("data-d", 6).text(t).node();
         addItem(el, P[k], dx, dy, "start");
     });

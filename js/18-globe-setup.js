@@ -116,7 +116,7 @@ const gDot = gPts.selectAll("circle").data(gStops).join("circle").attr("class", 
     exitGlobe(P[d.k], Math.max(kRef() * 1.25, 2));
 });
 // gLbl＝旅の名前の札（ヨーロッパ一周・エジプト・ケニアなど）
-const gLbl = gPts.selectAll("text").data([["RVN", "ヨーロッパ一周 2025.1–2", "eu", 12, -2], ["NBO", "エジプト・ケニア 2025.12–2026.1", "af", 12, 18], ["HNL", "ハワイ（Mとお母さん）", "hi", 10, -10], ["SEL", "韓国（M）", "ko", -96, -8], ["ECT", "ロンドン（M）", "ld", 10, -8], ["BKK", "タイ（予定）", "th", 10, 10], ["TSN", "中国（小5）", "cn", 10, -10], ["NRT", "日本", "", 8, -8]]).join("text").attr("class", d => "glbl " + d[2]).text(d => d[1]);
+const gLbl = gPts.selectAll("text").data([["RVN", "ヨーロッパ一周 2025.1–2", "eu", 12, -2], ["NBO", "エジプト・ケニア 2025.12–2026.1", "af", 12, 18], ["HNL", "ハワイ（Mとお母さん）", "hi", 10, -10], ["SEL", "韓国（M）", "ko", -96, -8], ["ECT", "ロンドン（M）", "ld", 10, -8], ["BKK", "タイ 2026.11", "th", 10, 10], ["TSN", "中国（小5）", "cn", 10, -10], ["NRT", "日本", "", 8, -8]]).join("text").attr("class", d => "glbl " + d[2]).text(d => d[1]);
 // gName＝寄港地の名前
 const gName = gPts.selectAll("text.gname").data(gStops).join("text").attr("class", d => "gname " + d.t).text(d => d.name);
 // vis＝地球の裏側（見えない側）の点かどうかの判定
