@@ -187,7 +187,7 @@ const ILLS = [
     { k: "CNX", ic: "fountain", name: "近くの公園を朝散歩", trip: "th", cap: "近くの公園を朝散歩した", lv: 3, photos: [PH.th_orchid] },
     { k: "CNX", ic: "pagoda", name: "路地裏にも寺院がある！", trip: "th", cap: "路地裏にも寺院がある！", lv: 3, photos: [PH.th_alleytemple] },
     { k: "CNX", ic: "churros", name: "バナナの春巻き？的なもの", trip: "th", cap: "狙っていたお店がまだ開店前だったので、近くの店で。バナナの春巻き？的な", lv: 3, photos: [PH.th_springroll] },
-    { k: "CNX", ic: "ramen", name: "2度目のナムなんちゃら麺", trip: "th", cap: "10:30頃。2度目のナムなんちゃら麺！これがうまい", lv: 3, photos: [PH.th_noodle2] },
+    { k: "CNX", ic: "ramen", name: "2度目のナムプリックオーン麺", trip: "th", cap: "10:30頃。2度目のナムプリックオーン麺！これがうまい", lv: 3, photos: [PH.th_noodle2] },
     { k: "CNX", ic: "cat", name: "猫！", trip: "th", cap: "猫！", lv: 3, photos: [PH.th_cat] },
     { k: "CNX", ic: "curry", name: "またおかゆ、そしてガパオライス", trip: "th", cap: "12時頃、チェンマイ初日に寄ったカフェへ。またおかゆ！とガパオライスを食べた", lv: 3, photos: [PH.th_gapao, PH.th_okayu] },
     { k: "CNX", ic: "storebag", name: "トイレットペーパーをセブンで", trip: "th", cap: "ホテルのトイレットペーパーがなくなったので、セブンで買った", lv: 3, photos: [PH.th_tp] },
