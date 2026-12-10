@@ -14,7 +14,7 @@ const NOTE_ARTICLES = [
     { trip: "af", by: "note", title: "エジプト8日間の旅④ カイロ編４", url: "https://note.com/ninom37/n/n4176b5258fb2", names: ["大エジプト博物館", "ラクダのレバー"], keys: [] },
     { trip: "af", by: "note", title: "エジプト8日間の旅⑤ ルクソール編１", url: "https://note.com/ninom37/n/n39a55f250cbf", names: ["ルクソール到着", "ネフェルティティホテルの屋上", "ラクダ肉のハンバーガー", "モロヘイヤスープ", "ルクソール神殿"], keys: [] },
     { trip: "af", by: "note", title: "エジプト8日間の旅⑥ ルクソール編２", url: "https://note.com/ninom37/n/ne451ab10f824", names: ["デンデラへの砂漠の道", "デンデラ神殿", "デンデラ神殿の猫", "サトウキビジュース", "ツアーの人とご飯", "モロヘイヤスープ"], keys: [] },
-    { trip: "af", by: "note", title: "エジプト8日間の旅⑦ フルガダ編１", url: "https://note.com/ninom37/n/n37147c096002", names: ["ルクソールからフルガダのバス", "砂漠の休憩所", "ホテルからの眺め", "ラクダ肉のステーキ", "ステラビールとジュース"], keys: [] },
+    { trip: "af", by: "note", title: "エジプト8日間の旅⑦ フルガダ編１", url: "https://note.com/ninom37/n/n37147c096002", names: ["ネフェルティティホテルの屋上", "ルクソールからフルガダのバス", "砂漠の休憩所", "ホテルからの眺め", "ラクダ肉のステーキ", "ステラビールとジュース"], keys: [] },
 ];
 // 移動手段コード→日本語名（パネルの札に出す）
 const MODEJ = { train: "列車", bus: "バス", boat: "船", car: "サファリジープ", van: "ツアーのバン", walk: "徒歩", air: "飛行機", mix: "乗継", trip: "日帰り", taxi: "タクシー", plan: "予定" };
