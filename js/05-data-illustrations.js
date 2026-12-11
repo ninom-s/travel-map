@@ -209,7 +209,7 @@ const ILLS = [
     { k: "CNX", ic: "sausage", name: "道端のソーセージと焼きバナナ", trip: "th", cap: "道端のソーセージ（スパイス効いてて最高に美味かった）と焼きバナナ！", lv: 3, photos: [PH.th_sausage, PH.th_grill] },
     { k: "CNX", ic: "stall", name: "途中のマーケット", trip: "th", cap: "旧市街を出てチェンマイ駅に向かいつつ、途中のマーケットへ！朝はまだ涼しくて行動しやすい", lv: 3, photos: [PH.th_street, PH.th_market] },
     { k: "CNX", ic: "taxi", name: "トゥクトゥクでチェンマイ駅へ", trip: "th", cap: "なんだかんだ時間を潰して、トゥクトゥクでチェンマイ駅へ！", lv: 3, photos: [PH.th_tuktuk] },
-    { k: "PSL", ic: "sleeper", name: "帰りも寝台列車、旧車両の二等車", trip: "th", cap: "帰りは旧車両の寝台列車の二等車でバンコクへ！おやすみ〜", lv: 3, photos: [PH.th_traininside, PH.th_sleeper2] },
+    { k: "PSL", ic: "sleeper", name: "帰りも寝台列車、旧車両の二等車", trip: "th", cap: "帰りは旧車両の寝台列車の二等車でバンコクへ！車内ではタロイモチップスも食べた。おやすみ〜", lv: 3, photos: [PH.th_traininside, PH.th_taro, PH.th_sleeper2] },
     { k: "BKK", ic: "metro", name: "通勤ラッシュの電車でホテルへ", trip: "th", cap: "次の日の朝5時くらいにバンコクに着いて、通勤ラッシュの電車に乗ってバンコクのホテルへ！", lv: 3, photos: [PH.th_metro] },
     { k: "BKK", ic: "glove", name: "ムエタイ", trip: "th", cap: "2026/11/27。バンコクでムエタイを見た" },
     { k: "TSN", ic: "tvtower", name: "天津タワー", trip: "cn", cap: "天津タワーの景品引換券が残っている", photos: [PH.cn_tvtower] },
