@@ -94,13 +94,12 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
             });
         });
         const places = ts.reduce((a, t) => a + t.stops.length, 0), days = sumStat(ts, 2), hours = sumStat(ts, 4), flights = (tot.air || { n: 0 }).n;
-        const plan = ts.every(t => t.key === "th"), hasPlan = ts.some(t => t.key === "th");
-        let h = tile(plan ? "行く国" : "訪れた国", cs.size, "か国") + tile(plan ? "行く場所" : "訪れた場所", places, "か所");
+        let h = tile("訪れた国", cs.size, "か国") + tile("訪れた場所", places, "か所");
         if (days !== null)
             h += tile("日数", days, "日");
         if (flights)
             h += tile("飛行機", flights, "便", hours !== null ? `機内に約${fmt(hours)}時間` : "");
-        h += tile(plan ? "移動する距離" : "移動した距離", "約" + fmt(r100(km)), "km", km ? `地球${(km / LAP).toFixed(1)}周ぶん` : "", true);
+        h += tile("移動した距離", "約" + fmt(r100(km)), "km", km ? `地球${(km / LAP).toFixed(1)}周ぶん` : "", true);
         el("stiles").innerHTML = h;
         const ms = MODES.filter(m => tot[m[0]] && tot[m[0]].km > 0);
         el("sbar").innerHTML = ms.map(m => `<i style="width:${(tot[m[0]].km / km * 100).toFixed(2)}%;background:${m[2]}"></i>`).join("");
@@ -117,8 +116,8 @@ if (!window.d3) throw new Error("d3 が読み込めていないため、地図�
             tt.hidden = true;
             tt.textContent = "";
         }
-        el("statsub").textContent = ts.length > 1 ? "いま地図に出している旅の合計" : (ts[0].key === "th" ? "タイ（2026.11。計画の線から計算）" : TRIPNAME[ts[0].key]);
-        el("snote").textContent = "" + (hasPlan && !plan ? "タイの距離などは、計画の線から計算している。" : "");
+        el("statsub").textContent = ts.length > 1 ? "いま地図に出している旅の合計" : (ts[0].key === "th" ? "タイ（2026.11）" : TRIPNAME[ts[0].key]);
+        el("snote").textContent = "";
     };
     // 外から呼べるように公開（旅の切り替え時に更新）
     window.__statsRefresh = refresh;
